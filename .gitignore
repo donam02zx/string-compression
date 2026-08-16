@@ -1,0 +1,19 @@
+# Build artifacts
+source/compressor
+source/compressor.exe
+*.o
+*.obj
+
+# Large benchmark data files used for Scenario 1/2 experiments — do NOT
+# commit multi-MB test files into git. Keep them locally or share via drive.
+benchmark_data/
+*.bench
+
+# OS / editor junk
+.DS_Store
+.vscode/
+*.swp
+
+# Report drafts in binary formats (track the source, not export churn)
+*.docx#
+~$*.docx
